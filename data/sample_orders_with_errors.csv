@@ -1,0 +1,13 @@
+Order ID,Order Date,Customer Name,Phone Number,Order Value,Payment Type,Order Status,Dispatch Date,Expected Delivery Date,Assigned Employee
+ORD-20001,2026-10-21 05:00,Nikhil Kumar,7680051935,1999,Prepaid,Unconfirmed,,,Anjali Nair
+ORD-20002,2026-10-19 18:00,Faisal Nair,7115956152,2499,Prepaid,Confirmed,,,Sneha Pillai
+ORD-20003,2026-10-19 08:00,Sana Nair,7384936197,499,Prepaid,In Transit,2026-10-20 04:00,2026-10-19,Arjun Das
+ORD-20004,2026-10-20 14:00,Priya Menon,6611365210,6100,COD,Failed Delivery,2026-10-21 00:00,2026-10-21,Fathima Rizwan
+ORD-20005,2026-10-21 01:00,,,4299,Prepaid,Confirmed,,,Sneha Pillai
+ORD-20006,2026-10-20 04:00,Vivaan Joshi,8591819409,499,Prepaid,Dispatched,2026-10-21 00:00,not a date,Arjun Das
+ORD-20007,2026-10-21 06:00,Neha Thomas,6626422169,-500,Prepaid,Confirmed,,,Anjali Nair
+ORD-20008,45/13/2026,Sana Reddy,7170525764,1199,COD,Unconfirmed,,,Sneha Pillai
+ORD-20001,2026-10-21 05:00,Nikhil Kumar,7680051935,1999,Prepaid,Unconfirmed,,,Anjali Nair
+,2026-10-19 18:00,Faisal Nair,7115956152,2499,Prepaid,Confirmed,,,Sneha Pillai
+ORD-10114,2026-10-16 10:00,Karthik Nair,8899621068,5400,COD,Delivered,2026-10-17 10:00,2026-10-19,Arjun Das
+ORD-10108,2026-10-16 11:00,Priya Joshi,8546129354,3499,COD,Delivered,2026-10-18 07:00,2026-10-20,Rahul Menon
